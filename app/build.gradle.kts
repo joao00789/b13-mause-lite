@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.b13.mausepro"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.b13.mausepro"
