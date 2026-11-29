@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">B13 Mause Pro</string>
+    <string name="library_title">Biblioteca</string>
+    <string name="search_hint">Pesquisar aplicativo…</string>
+    <string name="add_game_title">Adicionar jogo</string>
+    <string name="configured_section">Configurados</string>
+    <string name="not_configured_section">Disponíveis</string>
+    <string name="empty_library">Nenhum jogo adicionado ainda. Toque em + para adicionar.</string>
+</resources>
